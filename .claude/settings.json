@@ -1,16 +1,50 @@
 {
-  "includeCoAuthoredBy": false,
-  "model": "sonnet[1m]",
-  "hooks": {},
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "defaultMode": "auto"
+  },
+  "model": "sonnet",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  },
   "statusLine": {
     "type": "command",
-    "command": "sh /Users/andrewlawson/.claude/scripts/statusline.sh"
+    "command": "sh ~/.claude/scripts/statusline.sh"
   },
-  "enabledPlugins": {
-    "notify-talkback@adlawson-claude-plugins": false,
-    "language-go@adlawson-claude-plugins": true
+  "extraKnownMarketplaces": {
+    "zed-industries": {
+      "source": {
+        "source": "github",
+        "repo": "zed-industries/delta-claude"
+      }
+    }
   },
+  "feedbackDrafts": "notify",
   "effortLevel": "medium",
-  "voiceEnabled": true,
-  "theme": "light"
+  "modelSettings": {
+    "claude-sonnet-5": {
+      "effortLevel": "high"
+    }
+  },
+  "advisorModel": "opus",
+  "tui": "fullscreen",
+  "theme": "light",
+  "editorMode": "normal",
+  "autoCompactEnabled": true,
+  "agentPushNotifEnabled": true,
+  "voiceEnabled": true
 }

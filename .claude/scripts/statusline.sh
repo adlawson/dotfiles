@@ -1,5 +1,5 @@
 #!/bin/sh
-# Claude Code status line - mirrors oh-my-posh prompt (path + git branch)
+# Claude Code status line - mirrors the starship prompt (path + git branch)
 
 input=$(cat)
 cwd=$(echo "$input" | jq -r '.workspace.current_dir // .cwd')
