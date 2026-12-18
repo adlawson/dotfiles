@@ -19,3 +19,6 @@
 !/.config/
 !/.config/*
 !/.config/**/*
+
+# fish rewrites this itself
+/.config/fish/fish_variables

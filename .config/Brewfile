@@ -13,6 +13,8 @@ cask "docker"
 brew "folderify"
 cask "ghostty"
 brew "oh-my-posh"
+brew "fish"
+brew "starship"
 cask "zed"
 
 cask "font-jetbrains-mono"

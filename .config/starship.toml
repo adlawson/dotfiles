@@ -1,0 +1,43 @@
+# Right-side context: left is only the prompt symbol, path and branch float right.
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = false
+format = "$character"
+right_format = "$directory$git_branch$git_state$git_status"
+
+[character]
+success_symbol = "[󰅂](purple)"
+error_symbol = "[󰅂](red)"
+
+[directory]
+style = "bright-black"
+format = "[$path]($style) "
+truncation_length = 1
+truncate_to_repo = false
+fish_style_pwd_dir_length = 1
+home_symbol = "~"
+
+[git_branch]
+style = "white"
+symbol = ""
+format = "[$branch]($style)"
+
+[git_state]
+style = "bright-yellow"
+format = "( [$state( $progress_current/$progress_total)]($style))"
+
+# Colours: red conflict, green staged, yellow unstaged/untracked, bright-yellow operation in progress
+# Markers: = conflicts, + staged, * modified, ? untracked, - deleted, ~ renamed
+[git_status]
+style = "yellow"
+format = "( [$conflicted](red)[$staged](green)[$modified$renamed$deleted$untracked]($style))"
+conflicted = "="
+staged = "+"
+modified = "*"
+untracked = "?"
+deleted = "-"
+renamed = "~"
+ahead = ""
+behind = ""
+diverged = ""
+stashed = ""
