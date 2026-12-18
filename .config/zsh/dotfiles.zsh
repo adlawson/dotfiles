@@ -4,6 +4,14 @@
 dotfiles() {
   case $1 in
     install) dotfiles brew
+
+             # Make fish the login shell (needs sudo). Skipped when already set.
+             local fish_path=/opt/homebrew/bin/fish
+             if [[ -x $fish_path ]]; then
+               grep -qx $fish_path /etc/shells || echo $fish_path | sudo tee -a /etc/shells >/dev/null
+               [[ "$(dscl . -read /Users/$USER UserShell)" == "UserShell: $fish_path" ]] || chsh -s $fish_path
+             fi
+
              dotfiles git config --local status.showUntrackedFiles no && \
              dotfiles git submodule update --init && \
              vim +PlugInstall +qall ;;
