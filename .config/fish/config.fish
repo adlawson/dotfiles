@@ -1,5 +1,8 @@
 /opt/homebrew/bin/brew shellenv | source
 
+# Nix (home-manager) takes priority over Homebrew
+fish_add_path --move --prepend --path $HOME/.nix-profile/bin /nix/var/nix/profiles/default/bin
+
 set -gx LANG en_GB.UTF-8
 set -gx VISUAL vim
 set -gx EDITOR $VISUAL
