@@ -84,7 +84,7 @@
       "default_config_options": {
         "effort": "high",
         "model": "sonnet[1m]",
-        "mode": "plan",
+        "mode": "acceptEdits",
       },
       "type": "registry",
     },
