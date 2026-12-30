@@ -22,6 +22,11 @@ workspace = 3
 
 [[rules]]
 bundle_id = "com.superlogical.rex"
+title_contains = "Settings - "
+action = "float"
+
+[[rules]]
+bundle_id = "com.superlogical.rex"
 action = "route"
 workspace = 2
 
@@ -32,6 +37,8 @@ action = "float"
 [labs]
 command_tab = true
 
+[shortcuts]
+
 [shortcuts.bindings]
 "ctrl+right" = "switch next"
 "ctrl+left" = "switch prev"
@@ -39,6 +46,18 @@ command_tab = true
 "alt+shift+right" = "move next"
 "alt+shift+left" = "move prev"
 "alt+shift+w" = "float"
+"alt+shift+return" = "fullscreen"
 "alt+shift+space" = "none"
 "alt+shift+f" = "none"
-"alt+shift+return" = "fullscreen"
+"alt+shift+/" = "layout"
+"alt+/" = "none"
+"alt+shift+-" = "resize shrink"
+"alt+-" = "none"
+"alt+shift+=" = "resize grow"
+"alt+=" = "none"
+"alt+`" = "none"
+"alt+shift+`" = "none"
+"alt+h" = "none"
+"alt+j" = "none"
+"alt+k" = "none"
+"alt+l" = "none"
