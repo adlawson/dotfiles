@@ -6,7 +6,7 @@
 config-version = 2
 
 # Start AeroSpace at login
-start-at-login = true
+start-at-login = false
 
 # Treat native macOS tabs as windows of their own
 # See https://github.com/nikitabobko/AeroSpace/issues/68

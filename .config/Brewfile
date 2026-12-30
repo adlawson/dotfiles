@@ -5,6 +5,8 @@
 # brew bundle
 # ```
 
+tap "anomalyco/tap"
+
 cask "1password"
 cask "google-chrome"
 cask "spotify"
@@ -12,6 +14,7 @@ cask "spotify"
 cask "docker"
 brew "folderify"
 cask "ghostty"
+cask "anomalyco/tap/spaceman"
 brew "fish"
 brew "starship"
 cask "zed"

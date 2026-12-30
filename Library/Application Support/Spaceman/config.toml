@@ -1,0 +1,42 @@
+# Spaceman configuration.
+version = 1
+
+[settings]
+menu_bar_icon = "compact"
+layout = "columns"
+hud = false
+
+[settings.gaps]
+inner = 5
+top = 5
+bottom = 5
+left = 5
+right = 5
+
+[[rules]]
+bundle_id = "com.google.Chrome.app.cinhimbnkkaeohfgghhklpknlkffjgod"
+action = "route"
+workspace = 3
+
+[[rules]]
+bundle_id = "com.superlogical.rex"
+action = "route"
+workspace = 2
+
+[[rules]]
+bundle_id = "com.apple.finder"
+action = "float"
+
+[labs]
+command_tab = true
+
+[shortcuts.bindings]
+"ctrl+right" = "switch next"
+"ctrl+left" = "switch prev"
+"ctrl+=" = "balance"
+"alt+shift+right" = "move next"
+"alt+shift+left" = "move prev"
+"alt+shift+w" = "float"
+"alt+shift+space" = "none"
+"alt+shift+f" = "none"
+"alt+shift+return" = "fullscreen"
