@@ -5,6 +5,8 @@ version = 1
 menu_bar_icon = "compact"
 layout = "columns"
 hud = false
+single_window_max_width = 2048
+single_window_max_height = 1280
 
 [settings.gaps]
 inner = 5
